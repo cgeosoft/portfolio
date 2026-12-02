@@ -36,6 +36,7 @@
     "postcss-selector-parser": "^7.1.6",
     "source-map-js": "^1.2.2",
     "follow-redirects": "^1.16.1",
-    "undici": "^7.30.1"
+    "undici": "^7.30.1",
+    "ws": "^8.23.0"
   }
 }
