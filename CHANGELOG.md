@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.18.1] - 2026-12-02
+
+### Changed
+- Updated several third-party libraries to their latest minor and patch versions.
+- Updated the build tools and the desktop framework to newer versions.
+- Updated the chart, graph, and icon libraries to newer versions.
+
+### Fixed
+- The metrics page builds correctly again.
+
+### Security
+- Updated a network library to fix a known security issue.
+
+
 ## [0.18.0] - 2026-11-10
 
 ### Added
