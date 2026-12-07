@@ -25,11 +25,11 @@
     "website:publish": "bash scripts/release.sh publish-website"
   },
   "devDependencies": {
-    "assemblyscript": "0.28.20",
+    "assemblyscript": "0.28.21",
     "bun-types": "^1.4.5",
-    "playwright-core": "^1.65.1",
+    "playwright-core": "^1.65.2",
     "typescript": "^7.0.2",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.171.0"
   },
   "overrides": {
     "dompurify": "^3.4.17",
