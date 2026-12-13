@@ -2,7 +2,7 @@
 trimmedAt: 2026-11-05
 ---
 
-# CLAUDE.md
+# AGENTS.md
 
 ## Project
 
@@ -24,7 +24,7 @@ For files, configuration, access, logs and release, read `docs/architecture.md`.
 
 ## Skills
 
-Before you change an area, load its skill from `.claude/skills/`. The skill description tells which area the skill covers.
+Before you change an area, load its skill from `.agents/skills/`. The skill description tells which area the skill covers.
 
 ## Commands
 

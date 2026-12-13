@@ -25,7 +25,7 @@ trimmedAt: 2026-11-05
 
 ## Procedures
 
-- New API call: do CLAUDE.md rule 4. For old call sites, also add an entry in `modules/gui/src/rpc.ts`.
+- New API call: do AGENTS.md rule 4. For old call sites, also add an entry in `modules/gui/src/rpc.ts`.
 - New setting: add the type in `modules/shared/src/config-types.ts` and a `DEFAULT_CONFIG` entry in `config.ts`.
 
 ## Rules
