@@ -1,1 +1,0 @@
-../../../../agents/skills/financial-engineer.md
